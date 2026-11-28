@@ -1,0 +1,14 @@
+:root{color-scheme:light dark;font:clamp(16px,2vw,19px)/1.5 system-ui,sans-serif;color:#ecf8ef;background:#173a43}
+a{color:inherit}body{max-width:48rem;margin:0 auto;padding:clamp(12px,4vw,40px)}
+header{font-weight:700;color:#ffe399}h1{font-size:1.55rem;line-height:1.25}button,summary{font:inherit;cursor:pointer}
+button{border:2px solid #bad4cb;border-radius:.55rem;background:#e3f5df;color:#123b43;padding:.5rem .7rem}
+button:disabled{opacity:.62}button:focus-visible,summary:focus-visible{outline:3px solid #ffa931;outline-offset:3px}
+.lakh-links-tile[aria-pressed=true]{background:#ffd57a;color:#192f36}summary{min-height:44px}
+@media(prefers-color-scheme:light){:root{color:#173a43;background:#f8f6ed}header{color:#345f46}}
+.lakh-links-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem}
+      .lakh-links-board .lakh-links-tile{min-height:54px;padding:.45rem;white-space:normal;overflow-wrap:anywhere}
+      .lakh-links-tile[aria-pressed=true]{outline:3px double currentColor;outline-offset:-4px;font-weight:bold}
+      .lakh-links-tile[aria-pressed=true]::before{content:"✓ "}
+      .lakh-links-progress{font-variant-numeric:tabular-nums}
+      .lakh-links-feedback{min-height:1.5em}
+      @media(max-width:520px){.lakh-links-board{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -282,6 +282,7 @@ const backgroundEffects = {
 
 | Game | Type | Category | Status | Link |
 |------|------|----------|--------|------|
+| **Lakh Links** | Standalone | Puzzle | ✅ Local | [Play](games/Lakh_Links/index.html) |
 | **🎮 Tetris Evolution** | Embedded | Arcade | ✅ Local | `/games/tetris.html` |
 | **🧠 Memory Matrix** | Embedded | Puzzle | ✅ Local | `/games/memory.html` |
 | **🪨 Rock Paper Scissors** | Embedded | Arcade | ✅ Local | `/games/rps.html` |
