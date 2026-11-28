@@ -228,6 +228,15 @@ class ModernGameZone {
                 url: "games/memory.html"
             },
             {
+                title: "Lakh Links",
+                description: "Sort Hindi number names, rupee clues and percentages into four groups of equal value.",
+                image: "Images/lakh_links.png",
+                rating: "",
+                tags: ["Maths", "Hindi", "Place value"],
+                category: "puzzle",
+                url: "games/Lakh_Links/index.html"
+            },
+            {
                 title: "Tetris Evolution",
                 description: "The legendary block-stacking game with modern twists, special blocks, and competitive modes.",
                 image: "Images/Tetris.png",
